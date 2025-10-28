@@ -1,0 +1,47 @@
+/* css/chat-widget.css */
+
+/* A bolha flutuante no canto */
+.chat-bubble {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #8A2BE2; /* Roxo Decepticon */
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px; /* Tamanho do ícone */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9998;
+    transition: all 0.3s;
+}
+
+.chat-bubble:hover {
+    transform: scale(1.1);
+}
+
+/* O container da janela do chat (que fica escondido) */
+.chat-widget-container {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 370px; /* Largura padrão de widgets */
+    height: 500px; /* Altura padrão */
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    overflow: hidden;
+    display: none; /* Começa escondido */
+    z-index: 9999;
+}
+
+/* O iframe que vai carregar o chat-widget.php */
+.chat-widget-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
